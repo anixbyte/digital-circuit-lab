@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../MiNi project.srcs/sources_1/new/sawtooth.vhd" \
+"../../../../MiNi project.srcs/sources_1/new/sinewave.vhd" \
+"../../../../MiNi project.srcs/sources_1/new/waveform.vhd" \
+"../../../../MiNi project.srcs/sim_1/new/waveform_tb.vhd" \
+
+# Do not sort compile order
+nosort

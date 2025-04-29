@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../LABexam.srcs/sources_1/new/rotate.vhd" \
+"../../../../LABexam.srcs/sim_1/new/rotate_tb.vhd" \
+
+# Do not sort compile order
+nosort

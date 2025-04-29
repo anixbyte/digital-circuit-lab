@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../wavegen.srcs/sources_1/new/wavegen.vhd" \
+"../../../../wavegen.srcs/sim_1/new/wavegen_tb.vhd" \
+
+# Do not sort compile order
+nosort

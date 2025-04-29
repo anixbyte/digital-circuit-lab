@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Ung study material/Sem 6/digital circuit lab/lab2/lab2/lab2.sim/sim_1/synth/timing/xsim/mux161_tb_time_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux161
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Ung study material/Sem 6/digital circuit lab/lab2/lab2/lab2.srcs/sim_1/new/mux_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mux161_tb'

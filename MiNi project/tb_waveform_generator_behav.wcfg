@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_waveform_generator_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_waveform_generator" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="2,480.001 ns"></ZoomEndTime>
+      <Cursor1Time time="50.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="95"></NameColumnWidth>
+      <ValueColumnWidth column_width="194"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="7" />
+   <wvobject fp_name="/tb_waveform_generator/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_waveform_generator/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_waveform_generator/sine_out" type="other">
+      <obj_property name="ElementShortName">sine_out</obj_property>
+      <obj_property name="ObjectShortName">sine_out</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_waveform_generator/sawtooth_out" type="other">
+      <obj_property name="ElementShortName">sawtooth_out</obj_property>
+      <obj_property name="ObjectShortName">sawtooth_out</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_waveform_generator/NUM_POINTS" type="other">
+      <obj_property name="ElementShortName">NUM_POINTS</obj_property>
+      <obj_property name="ObjectShortName">NUM_POINTS</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_waveform_generator/MAX_AMPLITUDE" type="other">
+      <obj_property name="ElementShortName">MAX_AMPLITUDE</obj_property>
+      <obj_property name="ObjectShortName">MAX_AMPLITUDE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_waveform_generator/CLK_PERIOD" type="other">
+      <obj_property name="ElementShortName">CLK_PERIOD</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD</obj_property>
+   </wvobject>
+</wave_config>

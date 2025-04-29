@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "tb_waveform_generator_behav" "xil_defaultlib.tb_waveform_generator" -log "elaborate.log" 

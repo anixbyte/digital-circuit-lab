@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../siggen.srcs/sources_1/new/siggen.vhd" \
+"../../../../siggen.srcs/sim_1/new/siggen_tb.vhd" \
+
+# Do not sort compile order
+nosort

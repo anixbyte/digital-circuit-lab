@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../SineWave.srcs/sources_1/new/SineWave.vhd" \
+"../../../../SineWave.srcs/sim_1/new/SineWave_tb.vhd" \
+
+# Do not sort compile order
+nosort

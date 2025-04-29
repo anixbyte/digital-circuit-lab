@@ -1,0 +1,355 @@
+(DELAYFILE 
+(SDFVERSION "3.0" )
+(DESIGN "mux161")
+(DATE "Tue Apr 30 08:17:22 2024")
+(VENDOR "XILINX")
+(PROGRAM "Vivado")
+(VERSION "2023.2")
+(DIVIDER /)
+(TIMESCALE 1ps)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[0\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1420.2:1490.9:1490.9) (1420.2:1490.9:1490.9))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[10\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (839.6:973.2:973.2) (839.6:973.2:973.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[11\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (839.6:973.2:973.2) (839.6:973.2:973.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[12\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (839.6:973.2:973.2) (839.6:973.2:973.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[13\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (839.6:973.2:973.2) (839.6:973.2:973.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[14\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (839.6:973.2:973.2) (839.6:973.2:973.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[15\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (839.6:973.2:973.2) (839.6:973.2:973.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[1\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1413.7:1484.3:1484.3) (1413.7:1484.3:1484.3))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[2\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1399.6:1470.0:1470.0) (1399.6:1470.0:1470.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[3\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1398.3:1468.7:1468.7) (1398.3:1468.7:1468.7))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[4\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1403.5:1474.0:1474.0) (1403.5:1474.0:1474.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[5\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1420.4:1491.1:1491.1) (1420.4:1491.1:1491.1))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[6\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1411.0:1481.6:1481.6) (1411.0:1481.6:1481.6))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[7\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1414.7:1485.3:1485.3) (1414.7:1485.3:1485.3))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[8\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (839.6:973.2:973.2) (839.6:973.2:973.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE d_IBUF\[9\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (839.6:973.2:973.2) (839.6:973.2:973.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE sel_IBUF\[0\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1396.6:1467.1:1467.1) (1396.6:1467.1:1467.1))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE sel_IBUF\[1\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1388.8:1459.2:1459.2) (1388.8:1459.2:1459.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE sel_IBUF\[2\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (1405.7:1476.2:1476.2) (1405.7:1476.2:1476.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "IBUF")
+  (INSTANCE sel_IBUF\[3\]_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (839.6:973.2:973.2) (839.6:973.2:973.2))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "OBUF")
+  (INSTANCE y_OBUF_inst)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I O (3320.9:3523.1:3523.1) (3320.9:3523.1:3523.1))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "MUXF8")
+  (INSTANCE y_OBUF_inst_i_1)
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH S O (220.0:273.0:273.0) (220.0:273.0:273.0))
+      (IOPATH I1 O (76.0:94.0:94.0) (76.0:94.0:94.0))
+      (IOPATH I0 O (83.0:104.0:104.0) (83.0:104.0:104.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "MUXF7")
+  (INSTANCE y_OBUF_inst_i_2)
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH S O (239.0:296.0:296.0) (239.0:296.0:296.0))
+      (IOPATH I1 O (180.0:223.0:223.0) (180.0:223.0:223.0))
+      (IOPATH I0 O (175.0:217.0:217.0) (175.0:217.0:217.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "MUXF7")
+  (INSTANCE y_OBUF_inst_i_3)
+  (DELAY 
+    (ABSOLUTE 
+      (IOPATH S O (222.0:276.0:276.0) (222.0:276.0:276.0))
+      (IOPATH I1 O (156.0:193.0:193.0) (156.0:193.0:193.0))
+      (IOPATH I0 O (153.0:190.0:190.0) (153.0:190.0:190.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT6")
+  (INSTANCE y_OBUF_inst_i_4)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I5 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I4 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT6")
+  (INSTANCE y_OBUF_inst_i_5)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I5 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I4 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT6")
+  (INSTANCE y_OBUF_inst_i_6)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I5 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I4 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+  (CELLTYPE "LUT6")
+  (INSTANCE y_OBUF_inst_i_7)
+  (DELAY 
+    (PATHPULSE (50.0))
+    (ABSOLUTE 
+      (IOPATH I5 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I4 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I3 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I2 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I1 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+      (IOPATH I0 O (100.0:124.0:124.0) (100.0:124.0:124.0))
+    )
+  )
+)
+(CELL 
+    (CELLTYPE "mux161")
+    (INSTANCE )
+    (DELAY
+      (ABSOLUTE
+      (INTERCONNECT d_IBUF\[0\]_inst/O y_OBUF_inst_i_4/I5 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[10\]_inst/O y_OBUF_inst_i_6/I1 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[11\]_inst/O y_OBUF_inst_i_6/I0 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[12\]_inst/O y_OBUF_inst_i_7/I5 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[13\]_inst/O y_OBUF_inst_i_7/I3 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[14\]_inst/O y_OBUF_inst_i_7/I1 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[15\]_inst/O y_OBUF_inst_i_7/I0 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[1\]_inst/O y_OBUF_inst_i_4/I3 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[2\]_inst/O y_OBUF_inst_i_4/I1 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[3\]_inst/O y_OBUF_inst_i_4/I0 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[4\]_inst/O y_OBUF_inst_i_5/I5 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[5\]_inst/O y_OBUF_inst_i_5/I3 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[6\]_inst/O y_OBUF_inst_i_5/I1 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[7\]_inst/O y_OBUF_inst_i_5/I0 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[8\]_inst/O y_OBUF_inst_i_6/I5 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT d_IBUF\[9\]_inst/O y_OBUF_inst_i_6/I3 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[0\]_inst/O y_OBUF_inst_i_4/I4 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[0\]_inst/O y_OBUF_inst_i_5/I4 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[0\]_inst/O y_OBUF_inst_i_6/I4 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[0\]_inst/O y_OBUF_inst_i_7/I4 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[1\]_inst/O y_OBUF_inst_i_4/I2 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[1\]_inst/O y_OBUF_inst_i_5/I2 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[1\]_inst/O y_OBUF_inst_i_6/I2 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[1\]_inst/O y_OBUF_inst_i_7/I2 (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[2\]_inst/O y_OBUF_inst_i_2/S (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[2\]_inst/O y_OBUF_inst_i_3/S (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT sel_IBUF\[3\]_inst/O y_OBUF_inst_i_1/S (759.7:799.7:799.7) (759.7:799.7:799.7))
+      (INTERCONNECT y_OBUF_inst_i_1/O y_OBUF_inst/I (917.7:995.7:995.7) (917.7:995.7:995.7))
+      (INTERCONNECT y_OBUF_inst_i_2/O y_OBUF_inst_i_1/I0 (0.0:0.0:0.0) (0.0:0.0:0.0))
+      (INTERCONNECT y_OBUF_inst_i_3/O y_OBUF_inst_i_1/I1 (0.0:0.0:0.0) (0.0:0.0:0.0))
+      (INTERCONNECT y_OBUF_inst_i_4/O y_OBUF_inst_i_2/I0 (17.0:21.0:21.0) (17.0:21.0:21.0))
+      (INTERCONNECT y_OBUF_inst_i_5/O y_OBUF_inst_i_2/I1 (18.0:22.0:22.0) (18.0:22.0:22.0))
+      (INTERCONNECT y_OBUF_inst_i_6/O y_OBUF_inst_i_3/I0 (18.0:22.0:22.0) (18.0:22.0:22.0))
+      (INTERCONNECT y_OBUF_inst_i_7/O y_OBUF_inst_i_3/I1 (19.0:24.0:24.0) (19.0:24.0:24.0))
+      )
+    )
+)
+)
